@@ -1,9 +1,12 @@
-name: HTML CI/CD Pipeline
+      - name: Test HTML
+        run: htmlhint "**/*.html"
 
 on:
   push:
     branches:
       - main
+    paths:
+      - '**/*.html'
 
 permissions:
   contents: read
